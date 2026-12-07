@@ -26,7 +26,7 @@ export type PortfolioItem = {
 
 export const portfolioCategories = [
   { label: "Todos", value: "todos" },
-  { label: "Ensaios", value: "ensaios" },
+  { label: "Individual", value: "ensaios" },
   { label: "Profissional", value: "profissional" },
   { label: "Religiosos", value: "religiosos" },
 ] as const;
@@ -39,9 +39,8 @@ export const portfolioCollections: Partial<
 > = {
   ensaios: [
     { label: "Aniversário", value: "aniversario" },
-    { label: "Ar Livre", value: "ar-livre" },
+    { label: "Individual", value: "ar-livre" },
   ],
-  profissional: [{ label: "Profissional", value: "profissional" }],
   religiosos: [
     { label: "Batizado", value: "batizado" },
     { label: "Casamento", value: "casamento" },
@@ -50,8 +49,10 @@ export const portfolioCollections: Partial<
   ],
 };
 
-// A posição na lista define a sequência de leitura de cada álbum.
+// A galeria segue a ordem desta lista. Insira cada nova foto junto às
+// demais do mesmo ensaio e use um ID que ainda não esteja cadastrado.
 export const portfolioItems: PortfolioItem[] = [
+  // Aniversário
   {
     id: 1,
     src: "/images/ensaios/aniversario/bolocapa.jpg",
@@ -87,6 +88,7 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "ensaios", collection: "aniversario",
   },
+
   {
     id: 2,
     src: "/images/ensaios/aniversario/bolo01.jpg",
@@ -122,6 +124,7 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "ensaios", collection: "aniversario",
   },
+
   {
     id: 11,
     src: "/images/ensaios/aniversario/bolo12.jpg",
@@ -157,55 +160,73 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "ensaios", collection: "aniversario",
   },
+
+  // Individual
   {
     id: 16,
     src: "/images/ensaios/ar-livre/arlivrecapa.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Retrato com girassóis e tecido claro sob as árvores.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre", cover: true,
   },
   {
-    id: 21,
-    src: "/images/ensaios/ar-livre/arlivre4.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
-    width: 1200, height: 1800,
-    category: "ensaios", collection: "ar-livre",
-  },
-  {
-    id: 22,
-    src: "/images/ensaios/ar-livre/arlivre5.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
-    width: 1200, height: 1800,
-    category: "ensaios", collection: "ar-livre",
-  },
-  {
     id: 17,
     src: "/images/ensaios/ar-livre/9-_mg_3683.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher caminha pelo corredor de bambus.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
   {
     id: 18,
     src: "/images/ensaios/ar-livre/arlivre1.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher de rosa segura um tecido branco no gramado.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
   {
     id: 19,
     src: "/images/ensaios/ar-livre/arlivre2.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher sorri diante da folhagem.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
   {
     id: 20,
     src: "/images/ensaios/ar-livre/arlivre3.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher de vestido rosa em uma alameda arborizada.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
+  {
+    id: 22,
+    src: "/images/ensaios/ar-livre/arlivre5.jpg",
+    alt: "Retrato frontal de uma mulher com flores junto ao tronco de uma árvore.",
+    width: 1200, height: 1800,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 70,
+    src: "/images/ensaios/autoral/autoral1.jpg",
+    alt: "Ana Flavia veste jeans junto a um poste, diante do Theatro Municipal.",
+    width: 3456, height: 5184,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 71,
+    src: "/images/ensaios/autoral/autoral4.jpg",
+    alt: "A luz lateral ilumina o rosto de Ana Flavia diante de uma porta escura.",
+    width: 3456, height: 5184,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 72,
+    src: "/images/ensaios/autoral/autoral6.jpg",
+    alt: "Ana Flavia de branco junto à entrada em arco do Theatro Municipal.",
+    width: 1200, height: 1800,
+    category: "ensaios", collection: "ar-livre",
+  },
+
+  // Profissional
   {
     id: 30,
     src: "/images/profissional/profissional1.jpg",
@@ -234,6 +255,7 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "profissional", collection: "profissional",
   },
+
   {
     id: 31,
     src: "/images/profissional/profissional2.jpg",
@@ -248,6 +270,7 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "profissional", collection: "profissional",
   },
+
   {
     id: 35,
     src: "/images/profissional/profissional7.jpg",
@@ -269,6 +292,7 @@ export const portfolioItems: PortfolioItem[] = [
     width: 1200, height: 1800,
     category: "profissional", collection: "profissional",
   },
+
   {
     id: 39,
     src: "/images/profissional/profissional13.jpg",
@@ -290,192 +314,208 @@ export const portfolioItems: PortfolioItem[] = [
     width: 2048, height: 1365,
     category: "profissional", collection: "profissional",
   },
+
+  // Batizado
+  {
+    id: 42,
+    src: "/images/religiosos/batizado/batizadocapa.jpg",
+    alt: "Fotografia de batizado",
+    width: 1365, height: 2048,
+    category: "religiosos", collection: "batizado", cover: true,
+  },
   {
     id: 43,
     src: "/images/religiosos/batizado/batizado1.jpg",
-    alt: "Família com o bebê diante do crucifixo.",
+    alt: "Fotografia de batizado",
     width: 1200, height: 800,
     category: "religiosos", collection: "batizado",
   },
   {
     id: 44,
     src: "/images/religiosos/batizado/batizado2.jpg",
-    alt: "Celebrante e família reunidos junto à pia batismal.",
-    width: 1200, height: 1573,
+    alt: "Fotografia de batizado",
+    width: 1200, height: 800,
     category: "religiosos", collection: "batizado",
   },
   {
     id: 45,
     src: "/images/religiosos/batizado/batizado3.jpg",
-    alt: "Detalhe do sapatinho branco do bebê.",
-    width: 1365, height: 2048,
+    alt: "Fotografia de batizado",
+    width: 1200, height: 1573,
     category: "religiosos", collection: "batizado",
   },
   {
     id: 46,
     src: "/images/religiosos/batizado/batizado4.jpg",
-    alt: "Familiares se aproximam do celebrante com o bebê no colo.",
+    alt: "Fotografia de batizado",
     width: 2048, height: 1365,
     category: "religiosos", collection: "batizado",
   },
   {
     id: 47,
     src: "/images/religiosos/batizado/batizado5.jpg",
-    alt: "Mãos ajeitam a roupa branca junto ao bebê.",
+    alt: "Fotografia de batizado",
     width: 1365, height: 2048,
     category: "religiosos", collection: "batizado",
   },
   {
     id: 48,
     src: "/images/religiosos/batizado/batizado6.jpg",
-    alt: "Retrato do grupo diante do altar após o batizado.",
+    alt: "Fotografia de batizado",
     width: 2048, height: 1365,
     category: "religiosos", collection: "batizado",
   },
+
+  // Casamento
   {
     id: 49,
     src: "/images/religiosos/casamento/casamentocapa.jpg",
-    alt: "Estojo vermelho aberto com as alianças na palma da mão.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1800,
     category: "religiosos", collection: "casamento", cover: true,
   },
   {
-    id: 50,
-    src: "/images/religiosos/casamento/casamento1.jpg",
-    alt: "Noivos de costas diante do altar.",
-    width: 1200, height: 2043,
-    category: "religiosos", collection: "casamento",
-  },
-  {
-    id: 51,
-    src: "/images/religiosos/casamento/casamento2.jpg",
-    alt: "Noiva sorri ao se aproximar do rosto do noivo.",
-    width: 1200, height: 1800,
-    category: "religiosos", collection: "casamento",
-  },
-  {
-    id: 52,
-    src: "/images/religiosos/casamento/casamento3.jpg",
-    alt: "Detalhe das mãos do casal durante a troca de alianças.",
-    width: 1200, height: 1800,
-    category: "religiosos", collection: "casamento",
-  },
-  {
     id: 53,
     src: "/images/religiosos/casamento/casamento4.jpg",
-    alt: "Casal diante do celebrante, que segura um microfone.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 800,
     category: "religiosos", collection: "casamento",
   },
   {
     id: 54,
     src: "/images/religiosos/casamento/casamento5.jpg",
-    alt: "Casal abraçado sob uma imagem de Nossa Senhora.",
-    width: 1200, height: 1800,
-    category: "religiosos", collection: "casamento",
-  },
-  {
-    id: 55,
-    src: "/images/religiosos/casamento/casamento6.jpg",
-    alt: "Noivos erguem juntos uma imagem de Nossa Senhora.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1800,
     category: "religiosos", collection: "casamento",
   },
   {
     id: 56,
     src: "/images/religiosos/casamento/casamento7.jpg",
-    alt: "Celebrante e casal sob um crucifixo em uma parede vermelha.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1844,
     category: "religiosos", collection: "casamento",
   },
   {
     id: 57,
     src: "/images/religiosos/casamento/casamento8.jpg",
-    alt: "Homem inclinado sobre a mesa para assinar um documento.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1800,
     category: "religiosos", collection: "casamento",
   },
   {
     id: 58,
     src: "/images/religiosos/casamento/casamento9.jpg",
-    alt: "Mulher de verde assina um documento na igreja.",
+    alt: "Fotografia de casamento",
+    width: 1200, height: 1800,
+    category: "religiosos", collection: "casamento",
+  },
+
+  {
+    id: 50,
+    src: "/images/religiosos/casamento/casamento1.jpg",
+    alt: "Fotografia de casamento",
+    width: 1200, height: 2043,
+    category: "religiosos", collection: "casamento",
+  },
+  {
+    id: 51,
+    src: "/images/religiosos/casamento/casamento2.jpg",
+    alt: "Fotografia de casamento",
+    width: 1200, height: 1800,
+    category: "religiosos", collection: "casamento",
+  },
+  {
+    id: 52,
+    src: "/images/religiosos/casamento/casamento3.jpg",
+    alt: "Fotografia de casamento",
+    width: 1200, height: 1800,
+    category: "religiosos", collection: "casamento",
+  },
+  {
+    id: 55,
+    src: "/images/religiosos/casamento/casamento6.jpg",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1800,
     category: "religiosos", collection: "casamento",
   },
   {
     id: 59,
     src: "/images/religiosos/casamento/casamento10.jpg",
-    alt: "Noivos se beijam diante do crucifixo.",
+    alt: "Fotografia de casamento",
     width: 1200, height: 1744,
     category: "religiosos", collection: "casamento",
   },
+
+  // Eucaristia
   {
     id: 60,
     src: "/images/religiosos/eucaristia/eucaristiacapa.jpg",
-    alt: "Menina de óculos recebe a comunhão.",
+    alt: "Fotografia de primeira eucaristia",
     width: 1200, height: 1800,
     category: "religiosos", collection: "eucaristia", cover: true,
   },
   {
     id: 61,
     src: "/images/religiosos/eucaristia/eucaristia2.jpg",
-    alt: "Menina de olhos fechados com as mãos juntas em oração.",
+    alt: "Fotografia de primeira eucaristia",
     width: 1200, height: 1800,
     category: "religiosos", collection: "eucaristia",
   },
   {
     id: 62,
     src: "/images/religiosos/eucaristia/eucaristia3.jpg",
-    alt: "Menino de óculos inclina a cabeça com a mão sobre o peito.",
+    alt: "Fotografia de primeira eucaristia",
     width: 1200, height: 1800,
     category: "religiosos", collection: "eucaristia",
   },
   {
     id: 63,
     src: "/images/religiosos/eucaristia/eucaristia4.jpg",
-    alt: "Duas meninas de branco se abraçam na igreja.",
+    alt: "Fotografia de primeira eucaristia",
     width: 1200, height: 1800,
     category: "religiosos", collection: "eucaristia",
   },
   {
     id: 64,
     src: "/images/religiosos/eucaristia/eucaristia5.jpg",
-    alt: "Meninas de branco cantam durante a celebração.",
+    alt: "Fotografia de primeira eucaristia",
     width: 1200, height: 1800,
     category: "religiosos", collection: "eucaristia",
   },
+
+  // Pré-wedding
   {
     id: 65,
     src: "/images/religiosos/pw/pw1.jpg",
-    alt: "Casal de mãos dadas diante dos ícones da igreja.",
+    alt: "Ensaio fotográfico pré-wedding",
     width: 1365, height: 2048,
     category: "religiosos", collection: "pw",
   },
   {
     id: 66,
     src: "/images/religiosos/pw/pw2.jpg",
-    alt: "Mulher de véu estende a mão ao parceiro.",
+    alt: "Ensaio fotográfico pré-wedding",
     width: 1365, height: 2048,
     category: "religiosos", collection: "pw",
   },
   {
     id: 67,
     src: "/images/religiosos/pw/pw3.jpg",
-    alt: "Casal aproxima os rostos diante do altar.",
+    alt: "Ensaio fotográfico pré-wedding",
     width: 1365, height: 2048,
     category: "religiosos", collection: "pw",
   },
   {
     id: 68,
     src: "/images/religiosos/pw/pw4.jpg",
-    alt: "Detalhe das mãos do casal diante de um ícone iluminado.",
+    alt: "Ensaio fotográfico pré-wedding",
     width: 1365, height: 2048,
     category: "religiosos", collection: "pw",
   },
   {
     id: 69,
     src: "/images/religiosos/pw/pw5.jpg",
-    alt: "Casal se beija entre os ícones da igreja.",
+    alt: "Ensaio fotográfico pré-wedding",
     width: 1365, height: 2048,
     category: "religiosos", collection: "pw",
   },
