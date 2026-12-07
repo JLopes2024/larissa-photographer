@@ -39,7 +39,7 @@ const services = [
   },
 ];
 
-const faqs = [
+const polaroidFaqs = [
   {
     question: "As fotos da Polaroid são reveladas na hora?",
     answer:
@@ -55,6 +55,13 @@ const faqs = [
     answer:
       "Sim. A apresentação pode ser planejada para conversar com a estética e a identidade visual da celebração.",
   },
+];
+
+const generalFaqs = [
+  {
+    question: "Nunca fiz um ensaio. Você me orienta durante as fotos?",
+    answer: "Sim! Durante o ensaio, vou te orientando aos poucos. Podemos começar com um gesto simples, como caminhar ou olhar para a luz, até você se sentir à vontade diante da câmera.",
+  },
   {
     question: "Como funciona a reserva?",
     answer:
@@ -66,6 +73,32 @@ const faqs = [
       "As condições e formas de pagamento são informadas no orçamento, de acordo com o serviço e a cobertura escolhida.",
   },
 ];
+
+function FaqList({ items, openFirst = false }: {
+  items: { question: string; answer: string }[];
+  openFirst?: boolean;
+}) {
+  return (
+    <div className={styles.faqList}>
+      {items.map((faq, index) => (
+        <details
+          key={faq.question}
+          className={styles.faqItem}
+          open={openFirst && index === 0}
+        >
+          <summary>
+            <span>{faq.question}</span>
+            <span className={styles.faqIcon} aria-hidden="true" />
+          </summary>
+
+          <div className={styles.faqAnswer}>
+            <p>{faq.answer}</p>
+          </div>
+        </details>
+      ))}
+    </div>
+  );
+}
 
 export default function ServicosPage() {
   return (
@@ -179,6 +212,11 @@ export default function ServicosPage() {
                 </p>
               </div>
 
+              <section className={styles.polaroidFaq} aria-labelledby="polaroid-duvidas">
+                <h3 id="polaroid-duvidas">Dúvidas sobre a Polaroid</h3>
+                <FaqList items={polaroidFaqs} />
+              </section>
+
               <a
                 href={siteConfig.whatsapp.url}
                 target="_blank"
@@ -204,24 +242,7 @@ export default function ServicosPage() {
               </h2>
             </div>
 
-            <div className={styles.faqList}>
-              {faqs.map((faq, index) => (
-                <details
-                  key={faq.question}
-                  className={styles.faqItem}
-                  open={index === 0}
-                >
-                  <summary>
-                    <span>{faq.question}</span>
-                    <span className={styles.faqIcon} aria-hidden="true" />
-                  </summary>
-
-                  <div className={styles.faqAnswer}>
-                    <p>{faq.answer}</p>
-                  </div>
-                </details>
-              ))}
-            </div>
+            <FaqList items={generalFaqs} openFirst />
           </div>
         </section>
 

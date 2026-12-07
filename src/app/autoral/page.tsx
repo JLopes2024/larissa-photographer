@@ -63,7 +63,7 @@ const eventos = [
   },
   {
     id: "tiradentes",
-    secao: "Premiações",
+    secao: "Seleções em festivais",
     titulo: "CARTAS À TERRA | 15º Festival de Fotografia de Tiradentes 2026",
     pasta: "festival-tiradentes",
     nomeArquivo: /^FESTIVALTIRADENTES\d+\.(?:jpe?g|png|webp|avif)$/i,
@@ -137,9 +137,6 @@ export default function AutoralPage() {
                   ))}
                 </dl>
               </div>
-            </article>
-            <article id="projeto-integrador" className={styles.entry}>
-              <h3 className={styles.entryTitle}>Projeto Integrador</h3>
             </article>
           </div>
         </section>

@@ -111,6 +111,13 @@ export default function PortfolioGrid({ activeCategory, activeCollection, onCate
               </div>
             ))}
           </div>
+          {album.value === "ar-livre" && (
+            <p className="portfolio-series">
+              <Link href="/autoral#ana-flavia">
+                Conheça a série Moda urbana e a cultura do pertencimento <span aria-hidden="true">→</span>
+              </Link>
+            </p>
+          )}
           <a className="portfolio-quote" href={quoteUrl(album.value)}>
             Pedir orçamento de {serviceNames[album.value]} pelo WhatsApp
           </a>
@@ -133,6 +140,13 @@ export default function PortfolioGrid({ activeCategory, activeCollection, onCate
         </ul>
       )}
       <style jsx global>{`
+.portfolio-series { margin: 1.5rem 0 0; }
+.portfolio-series a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.portfolio-series a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .portfolio-quote {
   display: inline-block;
   margin-top: 1.5rem;
