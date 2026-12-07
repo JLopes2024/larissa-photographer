@@ -26,7 +26,7 @@ export type PortfolioItem = {
 
 export const portfolioCategories = [
   { label: "Todos", value: "todos" },
-  { label: "Ensaios", value: "ensaios" },
+  { label: "Individual", value: "ensaios" },
   { label: "Profissional", value: "profissional" },
   { label: "Religiosos", value: "religiosos" },
 ] as const;
@@ -39,7 +39,7 @@ export const portfolioCollections: Partial<
 > = {
   ensaios: [
     { label: "Aniversário", value: "aniversario" },
-    { label: "Ar Livre", value: "ar-livre" },
+    { label: "Individual", value: "ar-livre" },
   ],
   religiosos: [
     { label: "Batizado", value: "batizado" },
@@ -161,55 +161,67 @@ export const portfolioItems: PortfolioItem[] = [
     category: "ensaios", collection: "aniversario",
   },
 
-  // Ar livre
+  // Individual
   {
     id: 16,
     src: "/images/ensaios/ar-livre/arlivrecapa.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Retrato com girassóis e tecido claro sob as árvores.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre", cover: true,
   },
   {
-    id: 21,
-    src: "/images/ensaios/ar-livre/arlivre4.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
-    width: 1200, height: 1800,
-    category: "ensaios", collection: "ar-livre",
-  },
-  {
-    id: 22,
-    src: "/images/ensaios/ar-livre/arlivre5.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
-    width: 1200, height: 1800,
-    category: "ensaios", collection: "ar-livre",
-  },
-
-  {
     id: 17,
     src: "/images/ensaios/ar-livre/9-_mg_3683.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher caminha pelo corredor de bambus.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
   {
     id: 18,
     src: "/images/ensaios/ar-livre/arlivre1.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher de rosa segura um tecido branco no gramado.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
-
   {
     id: 19,
     src: "/images/ensaios/ar-livre/arlivre2.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher sorri diante da folhagem.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
   {
     id: 20,
     src: "/images/ensaios/ar-livre/arlivre3.jpg",
-    alt: "Ensaio fotográfico ao ar livre",
+    alt: "Mulher de vestido rosa em uma alameda arborizada.",
+    width: 1200, height: 1800,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 22,
+    src: "/images/ensaios/ar-livre/arlivre5.jpg",
+    alt: "Retrato frontal de uma mulher com flores junto ao tronco de uma árvore.",
+    width: 1200, height: 1800,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 70,
+    src: "/images/ensaios/autoral/autoral1.jpg",
+    alt: "Ana Flavia veste jeans junto a um poste, diante do Theatro Municipal.",
+    width: 3456, height: 5184,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 71,
+    src: "/images/ensaios/autoral/autoral4.jpg",
+    alt: "A luz lateral ilumina o rosto de Ana Flavia diante de uma porta escura.",
+    width: 3456, height: 5184,
+    category: "ensaios", collection: "ar-livre",
+  },
+  {
+    id: 72,
+    src: "/images/ensaios/autoral/autoral6.jpg",
+    alt: "Ana Flavia de branco junto à entrada em arco do Theatro Municipal.",
     width: 1200, height: 1800,
     category: "ensaios", collection: "ar-livre",
   },
